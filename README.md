@@ -14,6 +14,7 @@ Stories 4 and 5 are not part of the MVP, so the numbers skip to 6.
 6. As a warehouse manager, I want to record goods received from a supplier with the accepted, damaged and missing quantities, so that stock stays accurate and I can claim the difference from the supplier.
 7. As a warehouse manager, I want to send a shipment to a branch based on its request, so that it is deducted from the warehouse and marked as in transit to the branch.
 8. As a warehouse manager, I want to record a stock count at the end of every month, so that we find differences between the system and the shelf.
+9. As a warehouse manager, I want to set a minimum quantity for each product in the warehouse, so that I order from the supplier before it runs out.
 
 ## Design
 
@@ -26,6 +27,6 @@ I chose the MVP stories, then designed the entities and relationships from them,
 
 ## Status
 
-Design stage. Stories 1, 2, 3, 6, 7 and 8 are designed. No code yet.
+Design stage. Stories 1, 2, 3, 6, 7, 8 and 9 are designed. No code yet.
 
 Planned stack: ASP.NET Core Web API, MVC, EF Core, SQL Server.
