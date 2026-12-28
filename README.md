@@ -1,7 +1,7 @@
 # Inventory System
 
 An inventory system for a supermarket company with one main warehouse and three branches.
-It helps the warehouse manager to view stock levels and low stock, track damaged and expired items, keep supplier contact details, record goods received from suppliers, and send shipments to branches.
+It helps the warehouse manager to view stock levels and low stock, track damaged and expired items, keep supplier contact details, record goods received from suppliers, send shipments to branches, and record monthly stock counts.
 
 ## User Stories
 
@@ -13,6 +13,7 @@ Stories 4 and 5 are not part of the MVP, so the numbers skip to 6.
 
 6. As a warehouse manager, I want to record goods received from a supplier with the accepted, damaged and missing quantities, so that stock stays accurate and I can claim the difference from the supplier.
 7. As a warehouse manager, I want to send a shipment to a branch based on its request, so that it is deducted from the warehouse and marked as in transit to the branch.
+8. As a warehouse manager, I want to record a stock count at the end of every month, so that we find differences between the system and the shelf.
 
 ## Design
 
@@ -25,6 +26,6 @@ I chose the MVP stories, then designed the entities and relationships from them,
 
 ## Status
 
-Design stage. Stories 1, 2, 3, 6 and 7 are designed. No code yet.
+Design stage. Stories 1, 2, 3, 6, 7 and 8 are designed. No code yet.
 
 Planned stack: ASP.NET Core Web API, MVC, EF Core, SQL Server.
