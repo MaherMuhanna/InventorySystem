@@ -2,7 +2,7 @@
 
 An inventory system for a supermarket company with one main warehouse and three branches.
 It helps the warehouse manager to view stock levels and low stock, track damaged and expired items, keep supplier contact details, record goods received from suppliers, send shipments to branches, and record monthly stock counts.
-It also helps branch managers to check that shipments arrive complete, and get alerts about low stock and items that expire soon.
+It also helps branch managers to request goods from the warehouse, check that shipments arrive complete, and get alerts about low stock and items that expire soon.
 
 ## User Stories
 
@@ -19,6 +19,7 @@ Stories 4 and 5 are not part of the MVP, so the numbers skip to 6.
 10. As a branch manager, I want to check that the goods arrived complete, so that there is no unexplained shortage.
 12. As a branch manager, I want to get an alert about items in my branch that expire within a week, so that I can act before they go bad.
 13. As a branch manager, I want to set a minimum quantity for each product in my branch, so that I get an alert when stock drops below it and order before it runs out.
+15. As a branch manager, I want to send a goods request to the warehouse, so that I can refill what is missing in my branch.
 
 ## Design
 
@@ -31,6 +32,6 @@ I chose the MVP stories, then designed the entities and relationships from them,
 
 ## Status
 
-Design stage. Stories 1, 2, 3, 6, 7, 8, 9, 10, 12 and 13 are designed. No code yet.
+Design stage. Stories 1, 2, 3, 6, 7, 8, 9, 10, 12, 13 and 15 are designed. No code yet.
 
 Planned stack: ASP.NET Core Web API, MVC, EF Core, SQL Server.
