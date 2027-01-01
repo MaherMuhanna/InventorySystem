@@ -2,7 +2,7 @@
 
 An inventory system for a supermarket company with one main warehouse and three branches.
 It helps the warehouse manager to view stock levels and low stock, track damaged and expired items, keep supplier contact details, record goods received from suppliers, send shipments to branches, and record monthly stock counts.
-It also helps branch managers to request goods from the warehouse, confirm the quantities that arrived, record monthly stock counts, and get alerts about low stock and items that expire soon.
+It also helps branch managers to request goods from the warehouse, confirm the quantities that arrived, record monthly stock counts, cancel wrong invoices, and get alerts about low stock and items that expire soon.
 
 ## User Stories
 
@@ -28,6 +28,7 @@ Story 14 is not part of the MVP, so the numbers skip to 15.
 15. As a branch manager, I want to send a goods request to the warehouse, so that I can refill what is missing in my branch.
 16. As a branch manager, I want to confirm a warehouse shipment with the quantities that actually arrived, so that any difference between sent and received is visible.
 17. As a branch manager, I want to record a stock count at the end of every month, so that we find differences between the system and the shelf.
+18. As a branch manager, I want to cancel invoices that have a problem or a mistake, so that stock and sales stay correct.
 
 ## Design
 
@@ -40,6 +41,6 @@ I chose the MVP stories, then designed the entities and relationships from them,
 
 ## Status
 
-Design stage. Stories 1, 2, 3, 6, 7, 8, 9, 10, 12, 13, 15, 16 and 17 are designed. No code yet.
+Design stage. Stories 1, 2, 3, 6, 7, 8, 9, 10, 12, 13, 15, 16, 17 and 18 are designed. No code yet.
 
 Planned stack: ASP.NET Core Web API, MVC, EF Core, SQL Server.
